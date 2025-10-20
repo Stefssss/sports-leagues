@@ -1,0 +1,19 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+
+  &__input {
+    padding: 0.5rem 0.75rem;
+    color: var(--color-text-dark);
+    border: 1px solid var(--color-border-light);
+    border-radius: 6px;
+    min-width: 220px;
+    font-size: 1rem;
+
+    &:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px var(--color-focus-ring);
+    }
+  }
+}

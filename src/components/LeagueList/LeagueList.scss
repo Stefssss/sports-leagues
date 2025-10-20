@@ -1,0 +1,13 @@
+.league-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+
+  &--empty {
+    color: var(--color-text-main);
+    text-align: center;
+    padding: 1rem 0;
+    width: 100%;
+  }
+}

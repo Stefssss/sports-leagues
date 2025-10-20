@@ -1,0 +1,23 @@
+.app {
+  padding: 2rem;
+
+  &__title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--color-primary);
+  }
+
+  &__filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    background: var(--color-bg-app);
+    padding: 0.75rem 0;
+    z-index: 10;
+    border-bottom: 1px solid var(--color-border-light);
+  }
+}

@@ -1,0 +1,14 @@
+.league-badge {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+
+  &__img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 1px solid var(--color-border-light);
+    background: var(--color-badge-bg);
+  }
+}
