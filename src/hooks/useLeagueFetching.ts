@@ -13,7 +13,6 @@ export const useLeagueFetching = () => {
       const data = await fetchLeagues();
       setLeagues(data);
     };
-    console.log(1)
     load();
   }, []);
 
