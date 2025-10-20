@@ -1,4 +1,3 @@
-import React from "react";
 import "./SportFilter.scss";
 
 interface Props {
@@ -7,7 +6,7 @@ interface Props {
   sports: string[];
 }
 
-export const SportFilter: React.FC<Props> = ({ value, onChange, sports }) => {
+export const SportFilter = ({ value, onChange, sports }: Props) => {
   return (
     <div className="sport-filter">
       <select

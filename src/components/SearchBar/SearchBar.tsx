@@ -1,4 +1,3 @@
-import React from "react";
 import "./SearchBar.scss";
 
 interface Props {
@@ -6,7 +5,7 @@ interface Props {
   onChange: (value: string) => void;
 }
 
-export const SearchBar: React.FC<Props> = ({ value, onChange }) => {
+export const SearchBar = ({ value, onChange }: Props) => {
   return (
     <div className="search-bar">
       <input

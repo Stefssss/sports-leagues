@@ -1,4 +1,3 @@
-import React from "react";
 import type { League } from "../../api/leagues";
 import { LeagueCard } from "../LeagueCard/LeagueCard";
 import "./LeagueList.scss";
@@ -8,7 +7,7 @@ interface Props {
   onLeagueClick: (idLeague: string) => void;
 }
 
-export const LeagueList: React.FC<Props> = ({ leagues, onLeagueClick }) => {
+export const LeagueList = ({ leagues, onLeagueClick }: Props) => {
   if (!leagues || leagues.length === 0) {
     return <div className="league-list league-list--empty">No leagues found.</div>;
   }

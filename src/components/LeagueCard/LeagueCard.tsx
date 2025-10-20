@@ -1,4 +1,3 @@
-import React from "react";
 import type { League } from "../../api/leagues";
 import "./LeagueCard.scss";
 
@@ -7,7 +6,7 @@ interface Props {
   onClick: () => void;
 }
 
-export const LeagueCard: React.FC<Props> = ({ league, onClick }) => {
+export const LeagueCard = ({ league, onClick }: Props) => {
   const handleKeyDown = (e: React.KeyboardEvent<HTMLElement>) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();

@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import "./Modal.scss";
 
 interface Props {
@@ -6,7 +6,7 @@ interface Props {
   children: React.ReactNode;
 }
 
-export const Modal: React.FC<Props> = ({ onClose, children }) => {
+export const Modal = ({ onClose, children }: Props) => {
   useEffect(() => {
     const handleEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
