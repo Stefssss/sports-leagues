@@ -9,7 +9,7 @@ npm run dev
 
 Then open your browser at http://localhost:5173 or the URL shown in the terminal.
 
-
+All available commands (development, testing, coverage) are configured as scripts in the **`package.json`** file.
 
 🤖 AI Usage
 Used ChatGPT to assist with design ideas, gather UI/UX patterns, and generate initial code snippets.
